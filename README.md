@@ -241,29 +241,24 @@ or conference presentations are available.
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img width="48%" src="./assets/github-stats.svg" alt="GitHub statistics" />
+  <img width="48%" src="./assets/top-languages.svg" alt="Public repository language distribution" />
+</p>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=yogesh2389&show_icons=true&hide_border=false&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1&icon_color=22D3EE&border_color=1E3A5F&rank_icon=github" alt="GitHub statistics"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogesh2389&layout=compact&langs_count=8&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1&border_color=1E3A5F" alt="Most used languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=yogesh2389&background=0B1120&border=1E3A5F&stroke=164E63&ring=22D3EE&fire=22D3EE&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=94A3B8" alt="GitHub contribution streak"/>
-
-</div>
+<p align="center">
+  <img width="100%" src="./assets/streak-stats.svg" alt="Annual contribution streak statistics" />
+</p>
 
 ---
 
-<!-- ================= CONTRIBUTION GRAPH ================== -->
-
 ## 📈 Contribution Activity
 
-<div align="center">
+<p align="center">
+  <img width="100%" src="./assets/contribution-graph.svg" alt="GitHub contribution calendar" />
+</p>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yogesh2389&bg_color=0B1120&color=22D3EE&line=0891B2&point=F1F5F9&area=true&area_color=164E63&hide_border=true&custom_title=Development%20and%20Research%20Activity" alt="Contribution activity graph"/>
-
-</div>
+[View my live GitHub activity](https://github.com/yogesh2389#js-contribution-activity)
 
 ---
 
