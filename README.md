@@ -58,6 +58,7 @@ methodologies.
 
 ---
 
+
 <!-- ===================== RESEARCH ======================== -->
 
 ## 🔬 Research & Innovation
@@ -84,6 +85,8 @@ deep learning experimentation.
 | Ground Truth | Multi-reader Annotation and Nodule Analysis |
 | Methodology | Machine Learning, Deep Learning and Computer Vision |
 | Research Principles | Reproducibility, Validation and Reliability |
+
+---
 
 ### Research Workflow
 
