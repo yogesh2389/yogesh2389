@@ -88,26 +88,7 @@ deep learning experimentation.
 
 ---
 
-### Research Workflow
 
-```mermaid
-flowchart TD
-    A["LIDC-IDRI CT Dataset"] --> B["Dataset Inventory and DICOM Audit"]
-    B --> C["XML Annotation Extraction"]
-    C --> D["CT and Annotation Verification"]
-    D --> E["Physical Nodule Clustering"]
-    E --> F["Multi-reader Ground Truth"]
-    F --> G["Slice-level Dataset Preparation"]
-    G --> H["Deep Learning Experimentation"]
-    H --> I["Evaluation and Validation"]
-
-    classDef research fill:#111827,stroke:#22D3EE,color:#F1F5F9,stroke-width:1px;
-    class A,B,C,D,E,F,G,H,I research;
-```
-
-> Research in progress. The workflow represents the intended
-> research methodology, not a claim of completed experiments
-> or clinically validated results.
 
 ---
 
